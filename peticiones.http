@@ -1,0 +1,25 @@
+### Obtener todos los productos (GET)
+GET http://localhost:3000/products
+
+###
+
+### Agregar un nuevo producto (POST)
+POST http://localhost:3000/products
+Content-Type: application/json
+
+{
+    "id": 2,
+    "nombre": "Monitor basico",
+    "precio": 100,
+    "stock": 30
+}
+
+###
+
+### Probar Error 405 (Método no permitido)
+DELETE http://localhost:3000/products
+
+###
+
+### Probar Error 404 (Ruta no existe)
+GET http://localhost:3000/ruta-que-no-existe
